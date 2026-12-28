@@ -1,9 +1,9 @@
 {
-  "displayName": "SpaNET",
-  "name": "homebridge-spanet",
+  "displayName": "SpaNET2",
+  "name": "homebridge-spanet2",
   "type": "module",
   "version": "3.0.0",
-  "description": "Homebridge plugin to control Australian SpaNET spa's with the WiFi SpaLINK plugin module",
+  "description": "Homebridge plugin to control Australian & NZ SpaNET spa's with the WiFi SpaLINK plugin module",
   "funding": {
     "type": "paypal",
     "url": "https://paypal.me/blktourneur"
@@ -11,10 +11,10 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git://github.com/BlaT2512/homebridge-spanet.git"
+    "url": "git+https://github.com/karlvr/homebridge-spanet.git"
   },
   "bugs": {
-    "url": "https://github.com/BlaT2512/homebridge-spanet/issues"
+    "url": "https://github.com/karlvr/homebridge-spanet/issues"
   },
   "engines": {
     "node": "^20.18.0 || ^22.10.0 || ^24.0.0",
@@ -47,7 +47,7 @@
     "typescript": "^6.0.0",
     "typescript-eslint": "^8.65.0"
   },
-  "homepage": "https://github.com/BlaT2512/homebridge-spanet#readme",
+  "homepage": "https://github.com/karlvr/homebridge-spanet#readme",
   "author": "Blake Tourneur",
   "contributors": [
     "Karl von Randow"

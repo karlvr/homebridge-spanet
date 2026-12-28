@@ -59,7 +59,7 @@ export class SpaNETHomebridgePlatform implements DynamicPlatformPlugin {
   private async discoverDevices(): Promise<void> {
     const { email, password, spaName } = this.config;
     if (!email || !password || !spaName) {
-      this.log.error('Email, password and/or spa name not provided. Please configure the homebridge-spanet plugin.');
+      this.log.error('Email, password and/or spa name not provided. Please configure the plugin.');
       return;
     }
 

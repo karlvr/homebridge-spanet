@@ -2,7 +2,7 @@
   "pluginAlias": "SpaNETPlugin",
   "pluginType": "platform",
   "singular": false,
-  "footerDisplay": "For support visit [GitHub repository](https://github.com/BlaT2512/homebridge-spanet)",
+  "footerDisplay": "For support visit [GitHub repository](https://github.com/karlvr/homebridge-spanet)",
   "schema": {
     "type": "object",
     "properties": {
