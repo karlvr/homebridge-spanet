@@ -2,24 +2,35 @@
   <img src="https://raw.githubusercontent.com/homebridge/branding/6ef3a1685e79f79a2ecdcc83824e53775ec0475d/logos/homebridge-wordmark-logo-horizontal.svg" width="500">
 </p>
 
-# homebridge-spanet
-[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
-![npm](https://img.shields.io/npm/v/homebridge-spanet)
-![npm](https://img.shields.io/npm/dw/homebridge-spanet)
+# homebridge-spanet2
+![npm](https://img.shields.io/npm/v/homebridge-spanet2)
+![npm](https://img.shields.io/npm/dw/homebridge-spanet2)
 
 Homebridge SpaNET is a [Homebridge](https://github.com/homebridge/homebridge) plugin for controlling Australian/NZ spas with a SpaNET WiFi module. Spas that can be controlled with the SpaNET SmartLink app can be used. The plugin for Homebridge allows Homekit integration to control your spa, allowing you to integrate it into your smart home and control via routines/voice commands or however you like.
+
+This plugin is a fork of [homebridge-spanet](https://github.com/BlaT2512/homebridge-spanet) by Blake Tourneur.
 
 # Installation
 Please ensure you are running the latest version of Homebridge (heres how to [install](https://github.com/homebridge/homebridge/wiki) if you haven't already). To install this plugin, run the following command on your Homebridge hosts command line/terminal application:
 ```
-npm i -g homebridge-spanet
+npm i -g homebridge-spanet2
 ```
-NOTE: For best performance, and due to the number of accessories this device exposes it is recommended you run this plugin on a child bridge (Homebridge Web Interface > Plugins > homebridge-spanet > Bridge Settings).
+NOTE: For best performance, and due to the number of accessories this device exposes it is recommended you run this plugin on a child bridge (Homebridge Web Interface > Plugins > homebridge-spanet2 > Bridge Settings).
 
 This also makes it easy to add the bridge in the Home app and create a room for the Spa, making all the spa accessories in their own room.
 
+# Moving from homebridge-spanet
+This plugin replaces the original homebridge-spanet plugin. To move to it:
+1. Uninstall homebridge-spanet. If Homebridge asks whether to remove the plugin’s configuration, keep the configuration.
+2. Install homebridge-spanet2.
+3. Restart Homebridge.
+
+Your existing configuration continues to work, because both plugins use the same platform name. When Homebridge starts, it moves the spa accessories to homebridge-spanet2, so the accessories keep their rooms in the Home app.
+
+Do not keep both plugins installed. Both plugins register the platform name `SpaNETPlugin`, and Homebridge does not load a platform name that two plugins register.
+
 # Setup
-Configure the plugin in Homebridge Web Interface > Plugins > homebridge-spanet > Settings
+Configure the plugin in Homebridge Web Interface > Plugins > homebridge-spanet2 > Settings
 
 Email: The email you use to access the SmartLink app
 
